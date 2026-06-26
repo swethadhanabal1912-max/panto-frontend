@@ -15,9 +15,8 @@ export default function Homesection() {
               </span>
             </h1>
             <p className="text-lg text-white leading-relaxed dark:text-white">
-              Turn your room with panto into a lot more minimalist
-              <br />
-              and modern with ease and speed
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, animi ratione quibusdam veniam,<br/> mollitia officiis repudiandae illum, alias sunt quidem quo eveniet nam quasi porro ipsum omnis dolorum id consectetur.
+              
             </p> 
             
 
